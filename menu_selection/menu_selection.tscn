@@ -1,0 +1,91 @@
+[gd_scene load_steps=7 format=3 uid="uid://bxtm0gy4bgx5w"]
+
+[ext_resource type="Script" uid="uid://jncww8bdwm27" path="res://menu_selection/menu_selection.gd" id="1_kxrkp"]
+[ext_resource type="Texture2D" uid="uid://cm20365ptw4td" path="res://assets/officeBG.jpg" id="1_o1m23"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kxrkp"]
+bg_color = Color(0.2, 0.403922, 0.662745, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1ta1f"]
+bg_color = Color(0.200375, 0.405825, 0.6611, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uv5i2"]
+bg_color = Color(0.398773, 0.609952, 0.88102, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_right = 18
+corner_radius_bottom_left = 18
+corner_detail = 15
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h7am8"]
+bg_color = Color(0.4, 0.611765, 0.882353, 1)
+
+[node name="MenuSelection" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kxrkp")
+
+[node name="OfficeBg" type="Sprite2D" parent="."]
+self_modulate = Color(0.744181, 0.744181, 0.744181, 1)
+position = Vector2(584, 323)
+scale = Vector2(1.57249, 1.78611)
+texture = ExtResource("1_o1m23")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 113.0
+offset_top = 294.0
+offset_right = 347.0
+offset_bottom = 384.0
+theme_override_font_sizes/font_size = 25
+theme_override_styles/hover = SubResource("StyleBoxFlat_kxrkp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1ta1f")
+theme_override_styles/normal = SubResource("StyleBoxFlat_uv5i2")
+text = "Staff administrasi"
+
+[node name="Button2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 480.0
+offset_top = 290.0
+offset_right = 714.0
+offset_bottom = 380.0
+theme_override_font_sizes/font_size = 25
+theme_override_styles/hover = SubResource("StyleBoxFlat_kxrkp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1ta1f")
+text = "Coming soon"
+
+[node name="Button3" type="Button" parent="."]
+layout_mode = 0
+offset_left = 827.0
+offset_top = 290.0
+offset_right = 1061.0
+offset_bottom = 380.0
+theme_override_font_sizes/font_size = 25
+theme_override_styles/hover = SubResource("StyleBoxFlat_kxrkp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1ta1f")
+text = "Coming soon"
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 152.0
+offset_right = 781.0
+offset_bottom = 205.0
+theme_override_font_sizes/font_size = 30
+text = "Pilih karir yang akan dituju"
+
+[node name="backbutton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 63.0
+offset_top = 54.0
+offset_right = 166.0
+offset_bottom = 113.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_h7am8")
+text = "Kembali"
+
+[connection signal="pressed" from="Button" to="." method="_on_job1_pressed"]
+[connection signal="pressed" from="backbutton" to="." method="_on_backbutton_pressed"]

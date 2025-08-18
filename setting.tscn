@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://hsvfy5ilip04"]
+
+[sub_resource type="Theme" id="Theme_ct4j2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ct4j2"]
+bg_color = Color(0.727428, 0.727428, 0.727428, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1164.0
+offset_bottom = 648.0
+color = Color(1, 1, 1, 0)
+
+[node name="HSlider" type="HSlider" parent="."]
+layout_mode = 0
+offset_left = 216.0
+offset_top = 216.0
+offset_right = 927.0
+offset_bottom = 261.0
+theme = SubResource("Theme_ct4j2")
+theme_override_styles/slider = SubResource("StyleBoxFlat_ct4j2")

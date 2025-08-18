@@ -1,0 +1,134 @@
+[gd_scene load_steps=7 format=3 uid="uid://cqa6qjjnpixft"]
+
+[ext_resource type="Script" uid="uid://bhi6tfd5j6lo2" path="res://quiz1/quiz_1.gd" id="1_3mnkn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g5ox8"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Theme" id="Theme_t2j4i"]
+ItemList/colors/font_color = Color(0, 0, 0, 1)
+ItemList/colors/font_hovered_color = Color(0.533333, 0.533333, 0.533333, 1)
+ItemList/colors/font_selected_color = Color(0.531713, 0.531713, 0.531713, 1)
+ItemList/styles/panel = SubResource("StyleBoxFlat_g5ox8")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4mhg4"]
+bg_color = Color(0.916578, 0.333667, 0.385539, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3mnkn"]
+bg_color = Color(0.375821, 0.603316, 0.930166, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wo7kd"]
+bg_color = Color(0.376471, 0.603922, 0.929412, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3mnkn")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 653.0
+
+[node name="ItemList" type="ItemList" parent="."]
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.0685764
+anchor_right = 0.0729167
+anchor_bottom = 0.121914
+offset_left = 120.0
+offset_top = 238.0
+offset_right = 1034.0
+offset_bottom = 359.0
+theme = SubResource("Theme_t2j4i")
+item_count = 4
+icon_scale = 5.0
+item_0/text = "item 0"
+item_1/text = "item 1"
+item_2/text = "item 2"
+item_3/text = "item 3"
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="."]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 32.0
+offset_top = 121.0
+offset_right = 864.0
+offset_bottom = 225.0
+theme_override_font_sizes/font_size = 30
+text = "Question"
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 36.0
+offset_right = 142.0
+offset_bottom = 87.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_4mhg4")
+text = "Kembali"
+
+[node name="SubmitButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 905.0
+offset_top = 463.0
+offset_right = 1045.0
+offset_bottom = 518.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_3mnkn")
+text = "Submit"
+
+[node name="CountDownLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 552.0
+offset_top = 33.0
+offset_right = 672.0
+offset_bottom = 98.0
+theme_override_colors/font_color = Color(0.999837, 0.283205, 0.221544, 1)
+theme_override_font_sizes/font_size = 35
+text = "59:59"
+
+[node name="CountDownTimer" type="Timer" parent="."]
+autostart = true
+
+[node name="ConfirmationDialog" type="ConfirmationDialog" parent="."]
+title = "Konfirmasi"
+position = Vector2i(340, 280)
+size = Vector2i(498, 100)
+visible = true
+dialog_text = "Apakah anda yakin ingin kembali? Jawaban Anda akan direset."
+
+[node name="SoalLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 1013.0
+offset_top = 40.0
+offset_right = 1151.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 21
+text = "Soal 1/10"
+
+[node name="Back2MainMenu" type="Button" parent="."]
+layout_mode = 0
+offset_left = 425.0
+offset_top = 465.0
+offset_right = 698.0
+offset_bottom = 523.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_wo7kd")
+text = "Kembali ke menu utama"
+
+[connection signal="item_selected" from="ItemList" to="." method="_on_item_list_item_selected"]
+[connection signal="pressed" from="Button" to="." method="_on_kembali_pressed"]
+[connection signal="pressed" from="SubmitButton" to="." method="_on_submit_button_pressed"]
+[connection signal="timeout" from="CountDownTimer" to="." method="_on_count_down_timer_timeout"]
+[connection signal="confirmed" from="ConfirmationDialog" to="." method="_on_confirmation_dialog_confirmed"]
+[connection signal="pressed" from="Back2MainMenu" to="." method="_on_back_2_main_menu_pressed"]

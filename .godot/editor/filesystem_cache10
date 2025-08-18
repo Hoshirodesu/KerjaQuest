@@ -1,0 +1,22 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1755516482
+GeminiAPI.gd::GDScript/GDScript::7541154878068309458::1754380800::0::1::::<>Node<><>0<>0<><>::
+icon.svg::CompressedTexture2D/CompressedTexture2D::796184913507384485::1752068976::1752068994::1::::<><><>0<>0<>2241fe4ea1e1c5709bc2f5539e434619<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+setting.tscn::PackedScene::529765998139974555::1754660076::0::1::::<><><>0<>0<><>::
+::res://assets/::1752069875
+interview quiz-logo.jpg::CompressedTexture2D/CompressedTexture2D::5503331667159363166::1752069733::1752069734::1::::<><><>0<>0<>0f4dfaa88b9f13542c5a42553320ee8e<>res://.godot/imported/interview quiz-logo.jpg-570c267077d47918db34e35b0793ba9b.ctex::
+officeBG.jpg::CompressedTexture2D/CompressedTexture2D::5672415292726510909::1752069871::1752069875::1::::<><><>0<>0<>ed5524d440ab73fd44d1d5109500b0fd<>res://.godot/imported/officeBG.jpg-6b125269b9f49370df52a1f63c3a035e.ctex::
+::res://json/::1754381178
+Question.json::JSON/JSON::-1::1754381178::0::1::::<><><>0<>0<><>::
+::res://loker/::1754660075
+loker1.tscn::PackedScene::8462533998344300546::1754660075::0::1::::<><><>0<>0<><>::uid://g5jjmvvmehcq::::res://loker/loker_1.gd
+loker_1.gd::GDScript/GDScript::483627583221469616::1752810456::0::1::::<>Control<><>0<>0<><>::
+::res://main_menu/::1754660075
+main_menu.gd::GDScript/GDScript::5027365953893967633::1752073387::0::1::::<>Control<><>0<>0<><>::
+main_menu.tscn::PackedScene::48662690808953864::1754660075::0::1::::<><><>0<>0<><>::uid://cdvj8ocet0ybx::::res://main_menu/main_menu.gd<>uid://cm20365ptw4td::::res://assets/officeBG.jpg
+::res://menu_selection/::1754660075
+menu_selection.gd::GDScript/GDScript::658698431539082022::1752074298::0::1::::<>Control<><>0<>0<><>::
+menu_selection.tscn::PackedScene::4040760866990435534::1754660075::0::1::::<><><>0<>0<><>::uid://jncww8bdwm27::::res://menu_selection/menu_selection.gd<>uid://cm20365ptw4td::::res://assets/officeBG.jpg
+::res://quiz1/::1754660076
+quiz1.tscn::PackedScene::5897774152297396777::1754660076::0::1::::<><><>0<>0<><>::uid://bhi6tfd5j6lo2::::res://quiz1/quiz_1.gd
+quiz_1.gd::GDScript/GDScript::2896174036679244715::1754381709::0::1::::<>Control<><>0<>0<><>::

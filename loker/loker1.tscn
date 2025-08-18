@@ -1,0 +1,98 @@
+[gd_scene load_steps=4 format=3 uid="uid://dstkx0sijbqfa"]
+
+[ext_resource type="Script" uid="uid://g5jjmvvmehcq" path="res://loker/loker_1.gd" id="1_puguy"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kro2v"]
+bg_color = Color(0.481614, 0.563882, 0.969815, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_puguy"]
+bg_color = Color(1, 0.391483, 0.490219, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_puguy")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 1162.0
+offset_bottom = 655.0
+
+[node name="Label" type="Label" parent="."]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 342.0
+offset_top = 20.0
+offset_right = 849.0
+offset_bottom = 89.0
+theme_override_font_sizes/font_size = 25
+text = "Lowongan Pekerjaan — Staff Administrasi"
+
+[node name="Label2" type="Label" parent="."]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 73.0
+offset_top = 245.0
+offset_right = 585.0
+offset_bottom = 392.0
+theme_override_font_sizes/font_size = 15
+text = "Deskripsi Pekerjaan:
+- Mengelola dokumen dan arsip perusahaan secara rapi dan sistematis
+- Membuat laporan harian/mingguan/bulanan
+- Menginput data ke dalam sistem internal
+- Menyusun jadwal dan pengingat administrasi perusahaan
+- Berkoordinasi dengan divisi lain terkait dokumen dan administrasi"
+
+[node name="Label4" type="Label" parent="."]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 75.0
+offset_top = 431.0
+offset_right = 587.0
+offset_bottom = 578.0
+theme_override_font_sizes/font_size = 15
+text = "Kualifikasi:
+- Pendidikan minimal D3 Administrasi/Manajemen/Setara
+- Mampu mengoperasikan Microsoft Office, khususnya Excel dan Word
+- Teliti, rapi, dan memiliki kemampuan manajemen waktu yang baik
+- Memiliki pengalaman minimal 1 tahun di bidang administrasi lebih disukai
+- Komunikatif dan mampu bekerja dalam tim"
+
+[node name="Label3" type="Label" parent="."]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 63.0
+offset_top = 88.0
+offset_right = 575.0
+offset_bottom = 235.0
+theme_override_font_sizes/font_size = 15
+text = "Posisi: Staff Administrasi
+Perusahaan: PT Sukses Bersama Sejahtera
+Lokasi: Jakarta Selatan
+Gaji: Rp4.500.000 – Rp5.500.000 per bulan
+Tipe Pekerjaan: Penuh Waktu (Full-Time)"
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 965.0
+offset_top = 563.0
+offset_right = 1084.0
+offset_bottom = 605.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_kro2v")
+text = "Mulai"
+
+[node name="Button2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 820.0
+offset_top = 563.0
+offset_right = 942.0
+offset_bottom = 607.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_puguy")
+text = "Kembali"
+
+[connection signal="pressed" from="Button" to="." method="_on_startbutton_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_backbutton_pressed"]

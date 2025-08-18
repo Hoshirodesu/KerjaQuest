@@ -1,0 +1,120 @@
+[
+	{
+		"question": "1. Apa yang menjadi alasan Anda tertarik 
+		melamar posisi Staff Administrasi di PT Sukses Bersama Sejahtera?",
+		"answer": [
+		"A. Saya ingin mencoba pengalaman baru walaupun bidang ini tidak 
+		sesuai dengan latar belakang saya", 
+		"B. Saya sedang mencari pekerjaan apapun yang tersedia", 
+		"C. Saya memiliki latar belakang dan pengalaman yang sesuai dengan 
+		posisi ini dan tertarik berkontribusi dalam 
+		pengelolaan administrasi perusahaan", 
+		"D. Karena lokasinya dekat dengan tempat tinggal saya"
+		],
+		"correct_index": 2
+	},
+	{
+		"question": "2. Software apa yang paling sering digunakan 
+		dalam pekerjaan administrasi sehari-hari?",
+		"answer": [
+		"A. Adobe Photoshop dan Illustrator", 
+		"B. Microsoft Word dan Excel", 
+		"C. CorelDRAW dan AutoCAD", 
+		"D. Visual Studio dan GitHub"
+		],
+		"correct_index": 2
+	},
+	{
+		"question": "3. Ketelitian sangat penting dalam pekerjaan 
+		administrasi. Apa contoh praktik ketelitian yang tepat?",
+		"answer": [
+		"A. Menyimpan semua dokumen tanpa diperiksa", 
+		"B. Menginput data secara cepat tanpa perlu mengecek ulang", 
+		"C. Memeriksa kembali data yang diinput untuk menghindari kesalahan", 
+		"D. Menyuruh orang lain mengecek hasil kerja sendiri"
+		],
+		"correct_index": 2
+	},
+	{
+		"question": "4. Jika Anda diminta untuk menyusun laporan 
+		mingguan, apa langkah pertama yang akan Anda lakukan?",
+		"answer": [
+		"A. Menunggu perintah lebih lanjut", 
+		"B. Langsung membuat laporan berdasarkan ingatan pribadi", 
+		"C. Mengumpulkan data terlebih dahulu secara lengkap dan terorganisir", 
+		"D. Menyalin laporan minggu lalu tanpa perubahan"
+		],
+		"correct_index": 2
+	},
+	{
+		"question": "5. Ketika bekerja dalam tim, hal apa 
+		yang paling penting untuk dijaga?",
+		"answer": [
+		"A. Kompetisi antar rekan agar lebih produktif", 
+		"B. Komunikasi yang baik dan kerja sama yang efektif", 
+		"C. Tidak perlu komunikasi jika tugas sudah dibagi", 
+		"D. Fokus pada pekerjaan sendiri saja"
+		],
+		"correct_index": 2
+	},
+	
+	{
+		"question": "6. Anda diminta untuk mengatur arsip dokumen fisik yang jumlahnya 
+		cukup banyak. Apa langkah yang paling tepat?",
+		"answer": [
+		"A. Menyimpan dokumen berdasarkan tanggal masuk saja", 
+		"B. Mengarsipkan dokumen sesuai abjad atau kategori dengan label yang jelas", 
+		"C. Menumpuk dokumen di rak kosong terdekat", 
+		"D. Menyimpan semua dokumen dalam satu map besar agar tidak tercecer"
+		],
+		"correct_index": 1
+	},
+	
+	{
+		"question": "7. Jika Anda menghadapi tenggat waktu 
+		pekerjaan yang padat, apa yang sebaiknya Anda lakukan?",
+		"answer": [
+		"A. Mengerjakan yang mudah dulu tanpa memperhatikan prioritas", 
+		"B. Meminta rekan kerja untuk mengerjakan semua tugas Anda", 
+		"C. Menyusun skala prioritas dan menyelesaikan tugas paling penting lebih dahulu", 
+		"D. Mengabaikan tugas yang sulit agar tidak stres"
+		],
+		"correct_index": 2
+	},
+	
+	{
+		"question": "8. Bagaimana Anda menangani kesalahan 
+		input data yang sudah terlanjur dikirim ke atasan?",
+		"answer": [
+		"A. Diam saja agar tidak disalahkan", 
+		"B. Segera mengakui kesalahan dan memperbaikinya dengan data yang benar", 
+		"C. Menyalahkan rekan kerja lain", 
+		"D. Membiarkannya karena tidak akan berdampak besar"
+		],
+		"correct_index": 1
+	},
+	
+	{
+		"question": "9. Apa sikap yang paling penting dimiliki oleh seorang Staff Administrasi?",
+		"answer": [
+		"A. Kreatif dan artistik", 
+		"B. Percaya diri dan suka tampil", 
+		"C. Teliti, disiplin, dan bertanggung jawab", 
+		"D. Pemimpin dan tegas dalam mengambil keputusan"
+		],
+		"correct_index": 2
+	},
+	
+	{
+		"question": "10. Salah satu tugas Anda adalah membuat jadwal rapat mingguan. 
+		Apa yang sebaiknya Anda lakukan terlebih dahulu?",
+		"answer": [
+		"A. Langsung membuat jadwal tanpa mengecek ketersediaan peserta", 
+		"B. Menyusun agenda rapat dan meminta konfirmasi dari peserta tentang waktu yang tersedia", 
+		"C. Menjadwalkan rapat di waktu kosong Anda", 
+		"D. Menunggu hingga atasan menjadwalkan rapat sendiri"
+		],
+		"correct_index": 1
+	}
+
+]
